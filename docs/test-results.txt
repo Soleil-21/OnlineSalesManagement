@@ -1,0 +1,74 @@
+PASS: Anonymous cannot browse (IllegalStateException)
+PASS: Runtime polymorphism: customer
+PASS: Customer cannot add product (SecurityException)
+PASS: Customer cannot edit product (SecurityException)
+PASS: Customer cannot restock (SecurityException)
+PASS: Customer cannot archive (SecurityException)
+PASS: Customer cannot complete order (SecurityException)
+PASS: Customers only request active products
+PASS: Empty cart rejected (IllegalStateException)
+PASS: Zero quantity rejected (IllegalArgumentException)
+PASS: Negative quantity rejected (IllegalArgumentException)
+PASS: Cumulative overselling rejected (IllegalStateException)
+PASS: Cart remains unchanged after failure
+PASS: 5% automatic discount
+PASS: 10% automatic discount
+PASS: Cart collection is immutable (UnsupportedOperationException)
+PASS: Product snapshot is protected
+PASS: No discount below threshold
+PASS: Remove item
+PASS: Failed checkout propagates error (IllegalStateException)
+PASS: Failed checkout preserves cart
+PASS: Checkout uses session customer and clears cart only on success
+PASS: Customer history scoped to session owner
+PASS: Order details scoped to session owner
+PASS: Cancellation scoped to session owner
+PASS: Logout invalidates cart/session (IllegalStateException)
+PASS: New customer has independent cart
+PASS: New customer history scope
+PASS: Runtime polymorphism: admin
+PASS: Admin can see archived products
+PASS: Admin history includes all orders
+PASS: Admin cannot place customer orders (SecurityException)
+PASS: Blank product name rejected (IllegalArgumentException)
+PASS: Blank category rejected (IllegalArgumentException)
+PASS: Negative price rejected (IllegalArgumentException)
+PASS: Fractional cent rejected (IllegalArgumentException)
+PASS: Negative stock rejected (IllegalArgumentException)
+PASS: Valid product inserted only once
+PASS: Overloaded stock update prevents negative stock
+PASS: Positive stock adjustment
+PASS: Exact decimal arithmetic
+PASS: Discount >100% rejected (IllegalArgumentException)
+PASS: Negative discount rejected (IllegalArgumentException)
+PASS: Invalid password attempt 1
+PASS: Invalid password attempt 2
+PASS: Invalid password attempt 3
+PASS: Invalid password attempt 4
+PASS: Invalid password attempt 5
+PASS: Local login throttling after five attempts (IllegalStateException)
+PASS: Login allowed after cooldown
+Dec 04, 2026 4:21:48 PM controller.SalesController database
+WARNING: Database operation failed; SQLState: null
+PASS: Database failure distinguished from invalid password (IllegalStateException)
+PASS: Short registration username rejected (IllegalArgumentException)
+PASS: Blank full name rejected (IllegalArgumentException)
+PASS: Invalid email rejected (IllegalArgumentException)
+PASS: Missing address rejected (IllegalArgumentException)
+PASS: Short password rejected (IllegalArgumentException)
+PASS: Existing admin username protected (IllegalArgumentException)
+PASS: Registration creates customer only
+PASS: Registration does not create a session (IllegalStateException)
+PASS: Duplicate username rejected (IllegalArgumentException)
+PASS: New account rejects incorrect password
+PASS: Registered customer logs in
+PASS: Registered customer has no admin permissions (SecurityException)
+PASS: Registration blocked during session (IllegalStateException)
+PASS: New customer can buy under own identity
+PASS: New customer history scoped to own ID
+TOTAL PASSED: 66
+PASS: all 3 demo password hashes verify in Java and reject incorrect passwords
+PASS: new registration passwords use random salts and verify correctly
+PASS: invoice PDF generated (multi-page)
+PASS: Swing opens registration card; all three tables are read-only
+PostgreSQL integration test: NOT RUN (no PostgreSQL server/Maven/driver available). Registration SQL and database permission checks require local verification.
